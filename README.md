@@ -403,6 +403,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://maven.apache.org/images/maven-logo-black-on-white.png" height="14"/>  [Maven Tools MCP](https://github.com/arvindand/maven-tools-mcp) - Maven Central dependency intelligence for JVM build tools (Maven, Gradle, SBT, Mill) with Context7 integration for documentation support.
 - <img src="https://defang.io/favicon.png" height="14" /> [DefangLabs/defang](https://github.com/DefangLabs/defang) - CLI and MCP server for building and deploying Docker Compose-compatible projects to your own AWS, GCP, or DigitalOcean account.
 
+- [aiconvg/free-api-local-tools-mcp](https://github.com/aiconvg/free-api-local-tools-mcp) - 22 offline local tools for agents: text analysis/cleanup/diff, JSON/YAML/TOML/CSV/XML conversion, Base64/URL, timestamps, regex, hashing, QR generate/decode, JWT decode/verify, Cron parsing, calculators, password generation/strength, images-to-PDF, and EXIF reading. No token, no quota, no external requests.
 <br />
 
 ## 📊 <a name="data-visualization"></a>Data Visualization
